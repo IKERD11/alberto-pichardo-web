@@ -477,7 +477,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 640px) {
   .nav__links { display: none; }
   .services { grid-template-columns: 1fr; }
-  .quote { flex-basis: 88%; }
+  /* Carrusel a todo lo ancho: la tarjeta activa queda centrada y se asoman las vecinas a ambos lados */
+  .quotes__viewport { margin-inline: calc(50% - 50vw); border-radius: 0; }
+  .quotes__track { gap: .75rem; padding-inline: 8vw 0; align-items: center; }
+  /* el relleno final de un contenedor flex no cuenta al desplazar: se usa un separador */
+  .quotes__track::after { content: ""; flex: 0 0 calc(8vw - .75rem); align-self: stretch; }
+  .quote { flex-basis: 84vw; scroll-snap-align: center; min-height: 0; gap: 1.5rem; }
   .bento { grid-template-columns: 1fr; gap: 1rem; }
   .tile { min-height: 0; }
   .role { grid-template-columns: 1fr; gap: .5rem; padding-block: 1.6rem 1.6rem; padding-left: 1.75rem; }
