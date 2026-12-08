@@ -40,7 +40,7 @@ La página tiene superficies blancas y gris claro, tipografía del sistema grand
 4. **Experiencia** como tabla con fecha a la izquierda y separadores finos.
 5. **Formación** en dos bloques:
    - **Educación:** bento de 12 columnas. La ingeniería del IPN va en un mosaico oscuro grande con la línea 1990—1995; la licenciatura y los idiomas van a un lado y los cuatro cursos en fila.
-   - **Certificaciones:** seis tarjetas con un icono tipo app (monograma sobre degradado, no logotipos de marca) y un contador de credenciales.
+   - **Certificaciones:** seis tarjetas con el logotipo oficial del emisor (Google, Microsoft, Adobe) sobre un mosaico blanco tipo app, y un contador de credenciales. IC3 conserva un monograma hasta tener el logotipo oficial de Certiport.
 6. **Contacto** en negro:
    - Escritorio: cinco tarjetas.
    - Móvil: lista de filas.
