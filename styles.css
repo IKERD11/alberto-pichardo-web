@@ -216,6 +216,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Logotipo oficial del emisor sobre mosaico blanco */
 .cert__icon--logo { background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 4px 12px -6px rgba(0,0,0,.25); }
 .cert__icon--logo svg { width: 55%; height: 55%; }
+.cert__icon--logo img { width: 80%; height: auto; }
 .cert__name { text-wrap: balance; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
 .cert__meta { margin-top: .15rem; font-size: .875rem; color: var(--text-2); }
 
