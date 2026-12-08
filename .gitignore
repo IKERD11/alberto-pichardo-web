@@ -1,0 +1,7 @@
+# Herramientas locales (no son parte de la página)
+.claude/
+.impeccable/
+
+# Sistema
+Thumbs.db
+.DS_Store
