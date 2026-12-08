@@ -371,9 +371,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin-top: .9rem; font-size: clamp(1.4rem, 1.1rem + 1.4vw, 2.1rem); font-weight: 600; letter-spacing: -0.025em;
   animation: rise 700ms var(--ease-out) 110ms both; --d: 12px;
 }
-.rotator { position: relative; display: inline-grid; vertical-align: bottom; color: var(--blue-btn); text-align: left; }
+/* El ancho sigue a la palabra activa, así "Soy ___" queda siempre centrado */
+.rotator { position: relative; display: inline-grid; vertical-align: bottom; color: var(--blue-btn); grid-template-columns: 100%; justify-items: center; transition: width 450ms var(--ease-out); }
 .rotator__word {
-  grid-area: 1 / 1; opacity: 0; transform: translateY(0.45em); filter: blur(6px);
+  grid-area: 1 / 1; white-space: nowrap; opacity: 0; transform: translateY(0.45em); filter: blur(6px);
   transition: opacity 450ms var(--ease-out), transform 450ms var(--ease-out), filter 450ms var(--ease-out);
 }
 .rotator__word.is-on { opacity: 1; transform: none; filter: blur(0); }
@@ -458,6 +459,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   .hero__roles { animation: fade 250ms ease both; }
   .rotator__word, .rotator__word.is-out { transform: none; filter: none; transition: opacity 250ms ease; }
+  .rotator { transition: none; }
   .marquee__track { animation: none; flex-wrap: wrap; width: auto; padding-inline: 22px; }
   .marquee__track li[aria-hidden="true"] { display: none; }
   .marquee__viewport { -webkit-mask-image: none; mask-image: none; }

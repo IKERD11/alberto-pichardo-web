@@ -64,8 +64,14 @@ function countUp(el) {
 
 // ---------- Hero: palabra que rota ----------
 const words = [...document.querySelectorAll(".rotator__word")];
+const rotator = document.querySelector(".rotator");
+// el contenedor toma el ancho de la palabra visible para que la frase se recentre
+const fitRotator = (w) => { rotator.style.width = `${w.getBoundingClientRect().width}px`; };
 if (words.length && !reduceMotion) {
   let i = 0;
+  fitRotator(words[0]);
+  window.addEventListener("resize", () => fitRotator(words[i]));
+  document.fonts?.ready.then(() => fitRotator(words[i]));
   setInterval(() => {
     if (document.hidden) return;
     const prev = words[i];
@@ -74,6 +80,7 @@ if (words.length && !reduceMotion) {
     prev.classList.add("is-out");
     setTimeout(() => prev.classList.remove("is-out"), 320);
     words[i].classList.add("is-on");
+    fitRotator(words[i]);
   }, 2200);
 }
 
